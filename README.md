@@ -8,10 +8,7 @@ Most cluster-based recommendation systems suggest content from the same cluster 
 Instead, Recmix encourages discovery: besides the user's nearest cluster, it also suggests music from the furthest cluster to the user.
 
 ## Project structure
-The project is structured into 3 Jupyter notebooks:
-- `Dataset_Collection.ipynb` - data pre-processing and enrichment through scraping,
-- `Dataset_Cleaning.ipynb` - data cleaning and encoding,
-- `Training.ipynb` - model training, evaluation and recommendation algorithm.
+The project is implemented inside a Jupyter notebook, `Recmix.ipynb`, with setup instructions in the notebook itself.
 
 ## Methodology
 ### Dataset
